@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Stream</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* fills screen while maintaining aspect ratio */
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- Replace THUMBNAIL_IMAGE_URL with your thumbnail URL -->
+  <!-- Replace YOUR_DIRECT_VIDEO_LINK_HERE.mp4 with your video link -->
+  <video id="https:" controls>
+    <source src="https://cdn.pvvstream.pro/videos/-34901605/456239977/vid_720p.mp4?rs=720000&rb=4194304&secure=1F0ZZSAkYC5YucK5dTyH0Q%3D%3D%2C1755791051" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <script>
+    const video = document.getElementById('myVideo');
+
+    // Optional: play video when thumbnail is clicked
+    video.addEventListener('click', () => {
+      if (video.paused) {
+        video.play();
+      }
+    });
+  </script>
+</body>
+</html>
